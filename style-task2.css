@@ -1,0 +1,65 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial;
+}
+
+body{
+    background:#f4f4f4;
+    padding:30px;
+}
+
+h1{
+    text-align:center;
+    margin-bottom:20px;
+}
+
+input{
+    width:300px;
+    padding:10px;
+}
+
+button{
+    padding:10px 20px;
+    cursor:pointer;
+}
+
+#statusMessage{
+    margin:20px 0;
+    color:green;
+    font-weight:bold;
+}
+
+.profile-card{
+
+    background:white;
+    padding:20px;
+    margin-bottom:30px;
+    box-shadow:0 0 10px gray;
+}
+
+.profile-card img{
+
+    width:120px;
+    border-radius:50%;
+    margin-bottom:15px;
+
+}
+
+.repo-card{
+
+    background:white;
+    padding:15px;
+    margin-bottom:15px;
+    box-shadow:0 0 5px gray;
+
+}
+
+.language{
+
+    background:#ddd;
+    padding:5px;
+    border-radius:5px;
+
+}
